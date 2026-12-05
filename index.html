@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>연습-박하은 포트폴리오</title>
+    <title>박하은 포트폴리오</title>
     <link rel="stylesheet" href="./css/style.css" />
     <link
       rel="stylesheet"
@@ -12,6 +12,8 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <script defer src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
     <script defer src="./js/script.js"></script>
   </head>
   <body>
@@ -69,9 +71,9 @@
     <main>
       <section id="hero" class="hero">
         <h1 class="hero-title">
-          <span class="line line1">기획하고</span>
-          <span class="line line2 point">그려보고</span>
-          <span class="line line3">만듭니다</span>
+          <span class="line">기획하고</span>
+          <span class="line point">그려보고</span>
+          <span class="line">만듭니다</span>
         </h1>
 
         <div class="hero-card">
@@ -89,6 +91,190 @@
             </a>
             <a href="#about" class="btn btn-line">소개</a>
           </div>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <p class="section-label" data-aos="fade-up">ABOUT</p>
+        <h2 class="about-title" data-aos="fade-up">
+          사용자의 요구를<br />
+          <span class="point">작동하는 서비스</span>로
+        </h2>
+
+        <p class="about-lead" data-aos="fade-up">
+          저는 사용자의 문제를 이해하고 기술로 구체화하는 프론트엔드 개발자
+          박하은입니다.
+        </p>
+        <div class="about-desc" data-aos="fade-up">
+          <p>
+            서비스디자인공학을 전공하며 사용자 분석과 경험 설계의 가치를
+            배웠고,<br />
+            다양한 프로젝트를 통해 그 인사이트를 화면과 기능으로 연결하는 일에
+            흥미를 느꼈습니다.
+          </p>
+          <p>
+            사용자가 마주하는 화면부터 그 뒤의 동작까지<br />
+            완성도 있는 경험을 만드는 개발자로 성장하고 있습니다.
+          </p>
+        </div>
+
+        <div class="stats">
+          <div class="stat-item" data-aos="fade-up">
+            <span class="stat-num">6</span>
+            <span class="stat-label">프로젝트</span>
+            <span class="stat-sub">캡스톤 · 동아리 · 수업</span>
+          </div>
+          <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+            <span class="stat-num">3</span>
+            <span class="stat-label">동아리</span>
+            <span class="stat-sub">TAVE · UMC · DDD</span>
+          </div>
+          <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+            <span class="stat-num">1</span>
+            <span class="stat-label">수상</span>
+            <span class="stat-sub">TAVE 9th 최우수상</span>
+          </div>
+        </div>
+
+        <div class="tabs" data-aos="fade-up">
+          <button type="button" class="tab-btn active" data-tab="tab-profile">
+            Profile
+          </button>
+          <button type="button" class="tab-btn" data-tab="tab-skills">
+            Skills
+          </button>
+          <button type="button" class="tab-btn" data-tab="tab-timeline">
+            Timeline
+          </button>
+        </div>
+
+        <div class="panel active" id="tab-profile">
+          <div class="profile-list">
+            <dl class="profile-item">
+              <dt>이름</dt>
+              <dd>박하은</dd>
+            </dl>
+            <dl class="profile-item">
+              <dt>학교</dt>
+              <dd>성신여자대학교 4학년 재학</dd>
+            </dl>
+            <dl class="profile-item">
+              <dt>주전공</dt>
+              <dd>서비스디자인공학과</dd>
+            </dl>
+            <dl class="profile-item">
+              <dt>복수전공</dt>
+              <dd>AI융합학부</dd>
+            </dl>
+            <dl class="profile-item">
+              <dt>역할</dt>
+              <dd>Frontend Developer</dd>
+            </dl>
+            <dl class="profile-item">
+              <dt>GitHub</dt>
+              <dd>
+                <a href="https://github.com/prkhaeun" target="_blank"
+                  >github.com/prkhaeun</a
+                >
+              </dd>
+            </dl>
+          </div>
+        </div>
+
+        <div class="panel" id="tab-skills">
+          <div class="skill-grid">
+            <div class="skill-card">
+              <h3><i class="fa-solid fa-code"></i> Frontend</h3>
+              <ul>
+                <li>JavaScript, TypeScript</li>
+                <li>React 19, Next.js (App Router)</li>
+                <li>React Router</li>
+                <li>Tailwind CSS</li>
+              </ul>
+            </div>
+            <div class="skill-card">
+              <h3><i class="fa-solid fa-layer-group"></i> State &amp; Forms</h3>
+              <ul>
+                <li>TanStack Query</li>
+                <li>Zustand</li>
+                <li>React Hook Form, Zod</li>
+              </ul>
+            </div>
+            <div class="skill-card">
+              <h3><i class="fa-solid fa-plug"></i> API &amp; Web Platform</h3>
+              <ul>
+                <li>Axios, Fetch API, REST API · JWT</li>
+                <li>Canvas API, WebSocket</li>
+                <li>Capacitor, Vite</li>
+              </ul>
+            </div>
+            <div class="skill-card">
+              <h3><i class="fa-brands fa-git-alt"></i> Tools &amp; Workflow</h3>
+              <ul>
+                <li>Git / GitHub</li>
+                <li>Issue · PR · Code Review</li>
+                <li>Swagger, Vercel</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" id="tab-timeline">
+          <table class="timeline">
+            <caption>
+              학교 · 부트캠프 · 동아리 · 프로젝트 활동
+            </caption>
+            <thead>
+              <tr>
+                <th>연도</th>
+                <th>활동</th>
+                <th>내용</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="year">2022</td>
+                <td>성신여자대학교 입학</td>
+                <td>서비스디자인공학과</td>
+              </tr>
+              <tr>
+                <td class="year">2023</td>
+                <td>복수전공 이수 시작</td>
+                <td>AI융합학부</td>
+              </tr>
+              <tr>
+                <td class="year">2025</td>
+                <td>코드잇 스프린트</td>
+                <td>프론트엔드 부트캠프</td>
+              </tr>
+              <tr>
+                <td class="year" rowspan="3">2025–2026</td>
+                <td>TAVE 9th</td>
+                <td>NexERP · 최우수상</td>
+              </tr>
+              <tr>
+                <td>UMC 9th</td>
+                <td>BizScan</td>
+              </tr>
+              <tr>
+                <td>DDD 13th</td>
+                <td>5959</td>
+              </tr>
+              <tr>
+                <td class="year" rowspan="3">2026</td>
+                <td>융합캡스톤 디자인</td>
+                <td>틈짓</td>
+              </tr>
+              <tr>
+                <td>교내 캡스톤 디자인</td>
+                <td>GDAM</td>
+              </tr>
+              <tr>
+                <td>생성형 인공지능 디자인 수업</td>
+                <td>룸사수</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
     </main>

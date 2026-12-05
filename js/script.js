@@ -22,3 +22,20 @@ mobileLinks.forEach((link) => {
     menuIcon.classList.add("fa-bars");
   });
 });
+
+const tabButtons = document.querySelectorAll(".tab-btn");
+const tabPanels = document.querySelectorAll(".panel");
+
+tabButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    tabButtons.forEach((b) => b.classList.remove("active"));
+    tabPanels.forEach((p) => p.classList.remove("active"));
+
+    btn.classList.add("active");
+
+    const target = document.querySelector("#" + btn.dataset.tab);
+    target.classList.add("active");
+  });
+});
+
+AOS.init();
