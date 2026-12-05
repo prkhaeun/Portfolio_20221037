@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>박하은 포트폴리오</title>
+    <title>연습-박하은 포트폴리오</title>
     <link rel="stylesheet" href="./css/style.css" />
     <link
       rel="stylesheet"
@@ -15,6 +15,57 @@
     <script defer src="./js/script.js"></script>
   </head>
   <body>
+    <header class="navbar">
+      <nav class="desktop-menu">
+        <ul class="menu">
+          <li><a href="#about">About</a></li>
+          <li class="has-sub">
+            <a href="#projects"
+              >Projects <i class="fa-solid fa-angle-down"></i
+            ></a>
+            <ul class="sub-menu">
+              <li><a href="#teumjit">틈짓</a></li>
+              <li><a href="#nexerp">NexERP</a></li>
+              <li><a href="#gdam">GDAM</a></li>
+              <li><a href="#bizscan">BizScan</a></li>
+              <li><a href="#webbb">5959</a></li>
+              <li><a href="#roomsasu">룸사수</a></li>
+            </ul>
+          </li>
+          <li><a href="#notes">Notes</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="https://github.com/prkhaeun" target="_blank" class="github">
+        <i class="fa-brands fa-github"></i> GitHub
+      </a>
+
+      <button type="button" class="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="mobile-menu">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#teumjit" class="mobile-sub">틈짓</a>
+        <a href="#nexerp" class="mobile-sub">NexERP</a>
+        <a href="#gdam" class="mobile-sub">GDAM</a>
+        <a href="#bizscan" class="mobile-sub">BizScan</a>
+        <a href="#webbb" class="mobile-sub">5959</a>
+        <a href="#roomsasu" class="mobile-sub">룸사수</a>
+        <a href="#notes">Notes</a>
+        <a href="#contact">Contact</a>
+        <a
+          href="https://github.com/prkhaeun"
+          target="_blank"
+          class="mobile-github"
+        >
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+      </nav>
+    </header>
+
     <main>
       <section id="hero" class="hero">
         <h1 class="hero-title">
@@ -29,8 +80,8 @@
           </p>
           <p class="hero-info">
             박하은 · Frontend Developer<br />
-            성신여자대학교 서비스디자인공학과<br />
-            AI융합학부 4학년
+            성신여자대학교
+            <span class="major">서비스디자인공학과 · AI융합학부 4학년</span>
           </p>
           <div class="hero-btns">
             <a href="#projects" class="btn btn-fill">
