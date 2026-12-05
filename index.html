@@ -12,8 +12,8 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
-    <script defer src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <script defer src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script defer src="./js/script.js"></script>
   </head>
   <body>
@@ -26,15 +26,14 @@
               >Projects <i class="fa-solid fa-angle-down"></i
             ></a>
             <ul class="sub-menu">
-              <li><a href="#teumjit">틈짓</a></li>
-              <li><a href="#nexerp">NexERP</a></li>
               <li><a href="#gdam">GDAM</a></li>
-              <li><a href="#bizscan">BizScan</a></li>
-              <li><a href="#webbb">5959</a></li>
+              <li><a href="#teumjit">틈짓</a></li>
               <li><a href="#roomsasu">룸사수</a></li>
+              <li><a href="#bizscan">BizScan</a></li>
+              <li><a href="#nexerp">NexERP</a></li>
+              <li><a href="#webbb">5959</a></li>
             </ul>
           </li>
-          <li><a href="#notes">Notes</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -50,13 +49,12 @@
       <nav class="mobile-menu">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
-        <a href="#teumjit" class="mobile-sub">틈짓</a>
-        <a href="#nexerp" class="mobile-sub">NexERP</a>
         <a href="#gdam" class="mobile-sub">GDAM</a>
-        <a href="#bizscan" class="mobile-sub">BizScan</a>
-        <a href="#webbb" class="mobile-sub">5959</a>
+        <a href="#teumjit" class="mobile-sub">틈짓</a>
         <a href="#roomsasu" class="mobile-sub">룸사수</a>
-        <a href="#notes">Notes</a>
+        <a href="#bizscan" class="mobile-sub">BizScan</a>
+        <a href="#nexerp" class="mobile-sub">NexERP</a>
+        <a href="#webbb" class="mobile-sub">5959</a>
         <a href="#contact">Contact</a>
         <a
           href="https://github.com/prkhaeun"
@@ -221,9 +219,6 @@
 
         <div class="panel" id="tab-timeline">
           <table class="timeline">
-            <caption>
-              학교 · 부트캠프 · 동아리 · 프로젝트 활동
-            </caption>
             <thead>
               <tr>
                 <th>연도</th>
@@ -276,6 +271,225 @@
             </tbody>
           </table>
         </div>
+      </section>
+
+      <section id="projects" class="projects">
+        <h2 class="section-title" data-aos="fade-up">PROJECTS</h2>
+
+        <article id="gdam" class="project-card card-gdam" data-aos="fade-up">
+          <div class="project-text">
+            <div class="project-top">
+              <p class="project-place">
+                <span class="project-num">01</span> 교내 캡스톤 디자인
+              </p>
+              <p class="project-role">프론트엔드 주요 개발 · 2026</p>
+            </div>
+
+            <h3 class="project-name">GDAM</h3>
+            <p class="project-desc">
+              아동의 집·나무·사람 그림을 AI로 분석해<br />
+              심리 리포트를 제공하는 서비스
+            </p>
+
+            <div class="project-bottom">
+              <p class="project-stack">React · TanStack Query · jsPDF</p>
+              <button type="button" class="project-btn">
+                자세히 보기 <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="project-visual">
+            <div class="phone phone-back">
+              <img src="./img/gdam_1.svg" alt="GDAM 메인 화면" />
+            </div>
+            <div class="phone phone-front">
+              <img src="./img/gdam_5.svg" alt="GDAM 분석 리포트 화면" />
+            </div>
+          </div>
+        </article>
+
+        <article
+          id="teumjit"
+          class="project-card card-teumjit reverse"
+          data-aos="fade-up"
+        >
+          <div class="project-text">
+            <div class="project-top">
+              <p class="project-place">
+                <span class="project-num">02</span> 융합캡스톤 디자인
+              </p>
+              <p class="project-role">프론트엔드 단독 · 2026.09–10</p>
+            </div>
+
+            <h3 class="project-name">틈짓</h3>
+            <p class="project-desc">
+              장소·자세·제약 조건·가용 시간에 맞는<br />
+              짧은 스트레칭 루틴을 추천하는 모바일 서비스
+            </p>
+
+            <div class="project-bottom">
+              <p class="project-stack">Next.js · TypeScript · Capacitor</p>
+              <button type="button" class="project-btn">
+                자세히 보기 <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="project-visual">
+            <div class="phone phone-back">
+              <img src="./img/teumjit_1.svg" alt="틈짓 메인 화면" />
+            </div>
+            <div class="phone phone-front">
+              <img src="./img/teumjit_3.svg" alt="틈짓 스트레칭 진행 화면" />
+            </div>
+          </div>
+        </article>
+
+        <article
+          id="roomsasu"
+          class="project-card card-roomsasu"
+          data-aos="fade-up"
+        >
+          <div class="project-text">
+            <div class="project-top">
+              <p class="project-place">
+                <span class="project-num">03</span> 생성형 인공지능 디자인 수업
+              </p>
+              <p class="project-role">프론트엔드 + 백엔드 · 2026.05–06</p>
+            </div>
+
+            <h3 class="project-name">룸사수</h3>
+            <p class="project-desc">
+              기숙사생이 생활 성향에 맞는 룸메이트를 찾고<br />
+              방 규칙과 외박 상태를 관리하는 서비스
+            </p>
+
+            <div class="project-bottom">
+              <p class="project-stack">React · Express · WebSocket</p>
+              <button type="button" class="project-btn">
+                자세히 보기 <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="project-visual">
+            <div class="browser">
+              <img src="./img/roomsasu-1.png" alt="룸사수 메인 화면" />
+            </div>
+          </div>
+        </article>
+
+        <article
+          id="bizscan"
+          class="project-card card-bizscan reverse"
+          data-aos="fade-up"
+        >
+          <div class="project-text">
+            <div class="project-top">
+              <p class="project-place">
+                <span class="project-num">04</span> UMC 9th
+              </p>
+              <p class="project-role">프론트엔드 개발 · 2025.12–2026.02</p>
+            </div>
+
+            <h3 class="project-name">BizScan</h3>
+            <p class="project-desc">
+              공공데이터와 AI로 소상공인에게<br />
+              상권 분석과 맞춤 실행 전략을 제공하는 서비스
+            </p>
+
+            <div class="project-bottom">
+              <p class="project-stack">React · TanStack Query · Zustand</p>
+              <button type="button" class="project-btn">
+                자세히 보기 <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="project-visual">
+            <div class="browser">
+              <img src="./img/bizscan-1.png" alt="BizScan 상권 분석 대시보드" />
+            </div>
+          </div>
+        </article>
+
+        <article
+          id="nexerp"
+          class="project-card card-nexerp"
+          data-aos="fade-up"
+        >
+          <div class="project-text">
+            <div class="project-top">
+              <p class="project-place">
+                <span class="project-num">05</span> TAVE 9th
+              </p>
+              <p class="project-role">프론트엔드 주요 개발 · 2025.10–2026.01</p>
+            </div>
+
+            <h3 class="project-name">NexERP</h3>
+            <p class="project-desc">
+              인사·재고·물류 업무와 KPI 대시보드를<br />
+              하나의 흐름으로 연결한 클라우드 ERP
+            </p>
+
+            <div class="project-bottom">
+              <p class="project-stack">React · TypeScript · Recharts</p>
+              <button type="button" class="project-btn">
+                자세히 보기 <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="project-visual">
+            <div class="browser">
+              <img src="./img/erp-1.png" alt="NexERP 대시보드 화면" />
+            </div>
+          </div>
+        </article>
+
+        <article
+          id="webbb"
+          class="project-card card-webbb reverse"
+          data-aos="fade-up"
+        >
+          <div class="project-text">
+            <div class="project-top">
+              <p class="project-place">
+                <span class="project-num">06</span> DDD 13th
+              </p>
+              <p class="project-role">프론트엔드 개발 · 2026.03–07</p>
+            </div>
+
+            <h3 class="project-name">5959</h3>
+            <p class="project-desc">
+              취업·이직 준비생이 감정을 글로 쓰고<br />
+              댓글과 공감으로 서로를 응원하는 커뮤니티
+            </p>
+
+            <div class="project-bottom">
+              <p class="project-stack">Next.js · Zustand · TanStack Query</p>
+              <button type="button" class="project-btn">
+                자세히 보기 <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="project-visual">
+            <div class="phone phone-back">
+              <img
+                src="./img/5959_1.svg"
+                alt="5959 메인 화면 - 감정 몬스터가 담긴 고민 글 목록"
+              />
+            </div>
+            <div class="phone phone-front">
+              <img
+                src="./img/5959_2.svg"
+                alt="5959 글 상세 화면 - 공감과 위로 댓글"
+              />
+            </div>
+          </div>
+        </article>
       </section>
     </main>
   </body>
