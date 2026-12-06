@@ -1,5 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&display=swap");
 
+html {
+  scroll-behavior: smooth;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -722,6 +726,41 @@ ul {
   color: #c8f74f;
 }
 
+.footer {
+  padding: 40px 6%;
+  font-size: 14px;
+  color: #a3a59c;
+}
+
+#top-btn {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #c8f74f;
+  border-radius: 50%;
+  background-color: #0a0a08;
+  color: #c8f74f;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s;
+  z-index: 1000;
+}
+
+#top-btn.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+#top-btn:hover {
+  background-color: #c8f74f;
+  color: #0a0a08;
+}
+
 @media (max-width: 1200px) {
   .hero-title {
     font-size: 130px;
@@ -1045,5 +1084,17 @@ ul {
   .contact-btn {
     padding: 12px 22px;
     font-size: 14px;
+  }
+
+  .footer {
+    padding: 28px 20px;
+    font-size: 13px;
+  }
+
+  #top-btn {
+    right: 16px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
   }
 }

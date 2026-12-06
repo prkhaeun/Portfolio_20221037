@@ -38,4 +38,14 @@ tabButtons.forEach((btn) => {
   });
 });
 
+const topBtn = document.querySelector("#top-btn");
+
+window.addEventListener("scroll", () => {
+  topBtn.classList.toggle("show", scrollY > 500);
+});
+
+topBtn.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
 AOS.init();
